@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin-inline:auto;
+    padding: 20 20px;
+top: 200px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.header-naw{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    a{
+        color: rgb(255, 255, 255);
+    }
+}
+.number1{
+    background-color: tomato;
+    width: 184px;
+    height: 48px;
+    font-size: 14px;
+    border: none;
+}
+.number2{
+   
+}
+.section{
+    margin-left: 80px;
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.kam{
+    display: flex;
+    gap: 20px;
+}
+.t1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: aliceblue;
+    font-size: 20px;
+    
+    h1{
+        font-size: 50px;
+    }
+}
+.t2{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+    color: aliceblue;
+    font-size: 20px;
+    h1{
+        font-size: 50px;
+        
+    }
+}
+.section-naw{
+    h1{
+    color: aliceblue;
+    font-size: 55px;
+    
+}
+h6{
+    color: aliceblue;
+    font-size: 15px;
+}
+    /* display: flex; */
+    /* gap: 50px; */
+    /* margin-top: 50px; */
+    
+    h6{
+       margin-top: 20px; 
+    }
+    .t1{
+        margin-top: 20px;
+    }
+    .t2{
+        margin-top: 20px;
+    }
+    .number2{
+        margin-top: 20px;
+        
+    }
+}
+.b1{
+    width: 115px;
+    height: 48px;
+  background-color: tomato;
+  border: none;
+a{
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+}
+}
+.b2{
+    width: 200px;
+    height: 48px;
+border-color: tomato;
+background-color: black;
+/* color: aliceblue; */
+a{
+    color: rgb(255, 62, 4);
+    font-size: 20px;
+}
+}
+
+.section-end{
+width: 600px;
+height: 500px;
+background-color: rgba(236, 236, 236, 0.288);
+
+position: relative;
+.mustang{
+    position: absolute;
+    /* margin: 200px; */
+    right: 0;
+}
+}
+.section2{
+    margin-top: 50px;
+    h1{
+        color: aliceblue;
+        font-size: 50px;
+        
+    }
+}
+.card1{
+ margin-top: 50px;
+    img{     width: 584px;
+    height: 524px;
+    top: 720px;
+    
+}
+}
+.cards{
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 50px;
+}
+.container2{
+     max-width: 1200px;
+    width: 100%;
+    margin-inline:auto;
+    /* padding: 20 20px; */
+/* top: 200px; */
+}
